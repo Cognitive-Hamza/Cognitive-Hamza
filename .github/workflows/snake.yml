@@ -1,0 +1,41 @@
+name: Contribution snake
+
+# Draws the animated snake from the real contribution graph and publishes
+# the SVGs to the `output` branch, which the README reads from.
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily, 03:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/snake.yml]
+
+permissions:
+  contents: write # push the generated SVGs to the `output` branch
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#C8FF2E&color_dots=#161B22,#0B2A6F,#1747C9,#4C7BFF,#C8FF2E
+            dist/snake-light.svg?color_snake=#1747C9&color_dots=#EBEDF0,#C9D6FF,#8AA6FF,#3D6BFF,#0B1E4F
+
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update contribution snake
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

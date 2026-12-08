@@ -1,117 +1,109 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Hamza Ansari, Associate AIOps Engineer. Banner showing a slowly animated network of connected AI system nodes." />
+  <img src="assets/hero.svg" width="100%" alt="Hamza Ansari, Associate AIOps Engineer. Building AI-powered applications, intelligent workflows and practical systems." />
 </p>
 
 <p align="center">
-  <img src="assets/typing.svg" width="500" alt="Rotating headline: Associate AIOps Engineer. Building LLM-Powered Applications. AI Systems and Workflow Automation. Exploring Agentic AI and RAG." />
+  <img src="assets/typing.svg" height="50" alt="Associate AIOps Engineer. Building LLM-Powered Applications. AI Systems and Workflow Automation. Exploring Agentic AI and RAG." />
 </p>
 
 <p align="center">
-  Building AI-powered applications, intelligent workflows and practical systems.
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Role-Associate_AIOps_Engineer-C8FF2E?style=for-the-badge&labelColor=0B1E4F" alt="Role: Associate AIOps Engineer" />
-  <img src="https://img.shields.io/badge/Focus-LLM_Apps_%C2%B7_RAG_%C2%B7_Agents-1747C9?style=for-the-badge&labelColor=0B1E4F" alt="Focus: LLM applications, RAG and agents" />
-  <!-- TODO: replace YOUR_PROGRAM_HERE (underscores render as spaces) -->
-  <img src="https://img.shields.io/badge/Education-YOUR_PROGRAM_HERE-1747C9?style=for-the-badge&labelColor=0B1E4F" alt="Education: YOUR PROGRAM HERE" />
-  <img src="https://img.shields.io/badge/Direction-AI_Systems_Engineering-1747C9?style=for-the-badge&labelColor=0B1E4F" alt="Direction: AI systems engineering" />
+  <img src="assets/info-position.svg" height="62" alt="Position: Associate AIOps Engineer" />
+  <img src="assets/info-focus.svg" height="62" alt="Focus: LLM apps, RAG and agents" />
+  <img src="assets/info-direction.svg" height="62" alt="Direction: AI systems engineering" />
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <h3 align="center">Stack</h3>
 
-<div align="center">
-<table>
-  <tr>
-    <td><b>AI Engineering</b></td>
-    <td>
-      <img height="26" src="https://img.shields.io/badge/LLM_APIs-0B1E4F?style=flat-square" alt="LLM APIs" />
-      <img height="26" src="https://img.shields.io/badge/RAG-0B1E4F?style=flat-square" alt="RAG" />
-      <img height="26" src="https://img.shields.io/badge/AI_Agents-0B1E4F?style=flat-square" alt="AI Agents" />
-      <img height="26" src="https://img.shields.io/badge/LangChain-0B1E4F?style=flat-square&logo=langchain&logoColor=C8FF2E" alt="LangChain" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Development</b></td>
-    <td>
-      <img height="26" src="https://img.shields.io/badge/Python-0B1E4F?style=flat-square&logo=python&logoColor=C8FF2E" alt="Python" />
-      <img height="26" src="https://img.shields.io/badge/REST_APIs-0B1E4F?style=flat-square" alt="REST APIs" />
-      <img height="26" src="https://img.shields.io/badge/Git-0B1E4F?style=flat-square&logo=git&logoColor=C8FF2E" alt="Git" />
-      <img height="26" src="https://img.shields.io/badge/HTML-0B1E4F?style=flat-square&logo=html5&logoColor=C8FF2E" alt="HTML" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Data</b></td>
-    <td>
-      <img height="26" src="https://img.shields.io/badge/PostgreSQL-0B1E4F?style=flat-square&logo=postgresql&logoColor=C8FF2E" alt="PostgreSQL" />
-      <img height="26" src="https://img.shields.io/badge/MySQL-0B1E4F?style=flat-square&logo=mysql&logoColor=C8FF2E" alt="MySQL" />
-      <img height="26" src="https://img.shields.io/badge/NumPy-0B1E4F?style=flat-square&logo=numpy&logoColor=C8FF2E" alt="NumPy" />
-      <img height="26" src="https://img.shields.io/badge/Pandas-0B1E4F?style=flat-square&logo=pandas&logoColor=C8FF2E" alt="Pandas" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Systems</b></td>
-    <td>
-      <img height="26" src="https://img.shields.io/badge/Linux-0B1E4F?style=flat-square&logo=linux&logoColor=C8FF2E" alt="Linux" />
-      <img height="26" src="https://img.shields.io/badge/Docker-0B1E4F?style=flat-square&logo=docker&logoColor=C8FF2E" alt="Docker" />
-      <img height="26" src="https://img.shields.io/badge/Streamlit-0B1E4F?style=flat-square&logo=streamlit&logoColor=C8FF2E" alt="Streamlit" />
-      <img height="26" src="https://img.shields.io/badge/Jupyter-0B1E4F?style=flat-square&logo=jupyter&logoColor=C8FF2E" alt="Jupyter" />
-      <img height="26" src="https://img.shields.io/badge/Hugging_Face-0B1E4F?style=flat-square&logo=huggingface&logoColor=C8FF2E" alt="Hugging Face" />
-    </td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <sub><b>AI ENGINEERING</b></sub><br />
+  <img src="assets/stack-llm-apis.svg" height="34" alt="LLM APIs" />
+  <img src="assets/stack-rag.svg" height="34" alt="RAG" />
+  <img src="assets/stack-ai-agents.svg" height="34" alt="AI Agents" />
+  <img src="assets/stack-langchain.svg" height="34" alt="LangChain" />
+</p>
+
+<p align="center">
+  <sub><b>DEVELOPMENT</b></sub><br />
+  <img src="assets/stack-python.svg" height="34" alt="Python" />
+  <img src="assets/stack-rest-apis.svg" height="34" alt="REST APIs" />
+  <img src="assets/stack-git.svg" height="34" alt="Git" />
+  <img src="assets/stack-html.svg" height="34" alt="HTML" />
+</p>
+
+<p align="center">
+  <sub><b>DATA</b></sub><br />
+  <img src="assets/stack-postgresql.svg" height="34" alt="PostgreSQL" />
+  <img src="assets/stack-mysql.svg" height="34" alt="MySQL" />
+  <img src="assets/stack-numpy.svg" height="34" alt="NumPy" />
+  <img src="assets/stack-pandas.svg" height="34" alt="Pandas" />
+</p>
+
+<p align="center">
+  <sub><b>SYSTEMS</b></sub><br />
+  <img src="assets/stack-linux.svg" height="34" alt="Linux" />
+  <img src="assets/stack-docker.svg" height="34" alt="Docker" />
+  <img src="assets/stack-streamlit.svg" height="34" alt="Streamlit" />
+  <img src="assets/stack-jupyter.svg" height="34" alt="Jupyter" />
+  <img src="assets/stack-hugging-face.svg" height="34" alt="Hugging Face" />
+</p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">Selected Projects</h3>
+<h3 align="center">Public Builds</h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-**[Content_Generator](https://github.com/Cognitive-Hamza/Content_Generator)**
+<sub><code>01</code></sub>&nbsp; **[StreamLit-deployments](https://github.com/Cognitive-Hamza/StreamLit-deployments)**
 
-<!-- TODO: confirm this sentence and the tech list against the repo -->
-An early AI agent experiment for generating written content.
+Small Python programs (a library manager, a mini shop, a quiz, calculators and games) rebuilt as interactive Streamlit web apps.
 
-`Python` · `LLM API`
+`Python` `Streamlit`
 
-    </td>
+<sub>STATUS · Public source, runs with <code>streamlit run</code></sub>
+
+</td>
     <td width="50%" valign="top">
 
-**[StreamLit-deployments](https://github.com/Cognitive-Hamza/StreamLit-deployments)**
+<sub><code>02</code></sub>&nbsp; **[Python-Projects](https://github.com/Cognitive-Hamza/Python-Projects)**
 
-Python programs packaged and deployed as interactive web apps with Streamlit.
+A notebook collection of practical Python programs: trackers, calculators, quizzes and small management systems.
 
-`Python` · `Streamlit`
+`Python` `Jupyter`
 
-    </td>
+<sub>STATUS · Public source, one notebook per program</sub>
+
+</td>
   </tr>
 </table>
 
-<!-- TODO: keep only if accurate -->
-<p align="center"><sub>Most of my professional work is internal; the projects above are personal public builds.</sub></p>
+<p align="center"><sub>Most of my professional AIOps work is internal. These repositories are personal public builds.</sub></p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
-<h3 align="center">Contribution Activity</h3>
+<h3 align="center">Activity</h3>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Cognitive-Hamza&background=0A1640&border=1747C9&stroke=1E3E9E&ring=C8FF2E&fire=C8FF2E&currStreakNum=EEF3FF&sideNums=EEF3FF&currStreakLabel=C8FF2E&sideLabels=AFC2EE&dates=7F95C9&border_radius=14" alt="Hamza Ansari's GitHub contribution streak: total contributions, current streak and longest streak" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cognitive-Hamza/Cognitive-Hamza/output/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Cognitive-Hamza/Cognitive-Hamza/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/Cognitive-Hamza/Cognitive-Hamza/output/snake-dark.svg" width="100%" alt="Animated snake moving across Hamza Ansari's real GitHub contribution graph" />
+    <img src="https://raw.githubusercontent.com/Cognitive-Hamza/Cognitive-Hamza/output/snake-dark.svg" width="100%" alt="Animated snake moving across Hamza Ansari's GitHub contribution graph" />
   </picture>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cognitive-hamza/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1747C9?style=for-the-badge&labelColor=0B1E4F" alt="Connect with Hamza Ansari on LinkedIn" /></a>
-  <a href="https://github.com/Cognitive-Hamza"><img src="https://img.shields.io/badge/GitHub-Cognitive--Hamza-1747C9?style=for-the-badge&logo=github&logoColor=EEF3FF&labelColor=0B1E4F" alt="GitHub: Cognitive-Hamza" /></a>
+  <a href="https://www.linkedin.com/in/cognitive-hamza/"><img src="assets/btn-linkedin.svg" height="40" alt="Connect with Hamza Ansari on LinkedIn" /></a>
+  &nbsp;
+  <a href="https://github.com/Cognitive-Hamza"><img src="assets/btn-github.svg" height="40" alt="Hamza Ansari on GitHub" /></a>
 </p>
 
 <p align="center"><sub>Building practical AI systems: reliable, observable, useful.</sub></p>
