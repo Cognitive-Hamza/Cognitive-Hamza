@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="assets/hero-3d.webp" width="100%" alt="Hamza Ansari, Associate AIOps Engineer. Building AI-powered applications, intelligent workflows and practical systems. A three.js network of connected AI system nodes rotates slowly on the right." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp" />
+    <img src="assets/hero-dark.webp" width="100%" alt="Hamza Ansari, Associate AIOps Engineer. Building AI-powered applications, intelligent workflows and practical systems. An animated agent pipeline (prompt, retrieve, reason, act) shows signals flowing through a small neural network." />
+  </picture>
 </p>
 
 <p align="center">
@@ -17,7 +21,11 @@
 <h3 align="center">Stack</h3>
 
 <p align="center">
-  <img src="assets/stack-3d.webp" width="100%" alt="A rotating three.js globe of the technologies I work with: LLM APIs, RAG, agents, LangGraph, Python, FastAPI, React, Kotlin, PostgreSQL, Docker and more." />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.webp" />
+    <img src="assets/stack-dark.webp" width="100%" alt="A rotating globe of the technologies I work with: LLM APIs, RAG, agents, LangGraph, Python, FastAPI, React, Kotlin, PostgreSQL, Docker and more." />
+  </picture>
 </p>
 
 <p align="center">
@@ -117,7 +125,7 @@ A notebook collection of practical Python programs: trackers, calculators, quizz
 <h3 align="center">Activity</h3>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Cognitive-Hamza&background=0A1640&border=1747C9&stroke=1E3E9E&ring=C8FF2E&fire=C8FF2E&currStreakNum=EEF3FF&sideNums=EEF3FF&currStreakLabel=C8FF2E&sideLabels=AFC2EE&dates=7F95C9&border_radius=14" alt="Hamza Ansari's GitHub contribution streak: total contributions, current streak and longest streak" />
+  <img src="https://streak-stats.demolab.com/?user=Cognitive-Hamza&background=1747C9&border=FFFFFF22&stroke=FFFFFF33&ring=C8FF2E&fire=C8FF2E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C8FF2E&sideLabels=D7E3FF&dates=C9D8FF&border_radius=14" alt="Hamza Ansari's GitHub contribution streak: total contributions, current streak and longest streak" />
 </p>
 
 <p align="center">
