@@ -2,12 +2,8 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.webp" />
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.webp" />
-    <img src="assets/hero-dark.webp" width="100%" alt="Hamza Ansari, Associate AIOps Engineer. Building AI-powered applications, intelligent workflows and practical systems. An animated agent pipeline (prompt, retrieve, reason, act) shows signals flowing through a small neural network." />
+    <img src="assets/hero-dark.webp" width="100%" alt="Hamza Ansari, Associate AIOps Engineer: LLM apps, RAG, AI agents and automation. A glossy AI chip hovers over a cobalt circuit board while signals flow into it." />
   </picture>
-</p>
-
-<p align="center">
-  <img src="assets/typing.svg" height="50" alt="Associate AIOps Engineer. Building LLM-Powered Applications. AI Systems and Workflow Automation. Exploring Agentic AI and RAG." />
 </p>
 
 <p align="center">
@@ -16,113 +12,51 @@
   <img src="assets/info-direction.svg" height="62" alt="Direction: AI systems engineering" />
 </p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">Stack</h3>
-
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.webp" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.webp" />
-    <img src="assets/stack-dark.webp" width="100%" alt="A rotating globe of the technologies I work with: LLM APIs, RAG, agents, LangGraph, Python, FastAPI, React, Kotlin, PostgreSQL, Docker and more." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-stack-light.svg" />
+    <img src="assets/section-stack-dark.svg" width="100%" alt="01 / Stack" />
   </picture>
 </p>
 
 <p align="center">
-  <sub><b>AI ENGINEERING</b></sub><br />
-  <img src="assets/stack-llm-apis.svg" height="34" alt="LLM APIs" />
-  <img src="assets/stack-rag.svg" height="34" alt="RAG" />
-  <img src="assets/stack-ai-agents.svg" height="34" alt="AI Agents" />
-  <img src="assets/stack-langchain.svg" height="34" alt="LangChain" />
-  <img src="assets/stack-langgraph.svg" height="34" alt="LangGraph" />
-  <img src="assets/stack-hugging-face.svg" height="34" alt="Hugging Face" />
-  <img src="assets/stack-speech-ai.svg" height="34" alt="Speech AI" />
-  <img src="assets/stack-llm-observability.svg" height="34" alt="LLM Observability" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-dark.svg" width="100%" alt="Tech stack. AI engineering: LLM APIs, RAG, AI agents, LangChain, LangGraph, Hugging Face, speech AI, LLM observability. Backend: Python, FastAPI, Pydantic, SQLAlchemy, Celery, Redis, REST APIs, Playwright. Frontend and mobile: React, Next.js, TypeScript, Tailwind CSS, Kotlin, Jetpack Compose, Three.js, HTML. Data: PostgreSQL, MySQL, Qdrant, NumPy, Pandas, Plotly. Systems and tooling: Linux, Docker, Git, GitHub Actions, AWS S3, Sentry, pytest, Streamlit, Jupyter." />
+  </picture>
 </p>
 
 <p align="center">
-  <sub><b>BACKEND</b></sub><br />
-  <img src="assets/stack-python.svg" height="34" alt="Python" />
-  <img src="assets/stack-fastapi.svg" height="34" alt="FastAPI" />
-  <img src="assets/stack-pydantic.svg" height="34" alt="Pydantic" />
-  <img src="assets/stack-sqlalchemy.svg" height="34" alt="SQLAlchemy" />
-  <img src="assets/stack-celery.svg" height="34" alt="Celery" />
-  <img src="assets/stack-redis.svg" height="34" alt="Redis" />
-  <img src="assets/stack-rest-apis.svg" height="34" alt="REST APIs" />
-  <img src="assets/stack-playwright.svg" height="34" alt="Playwright" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-builds-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-builds-light.svg" />
+    <img src="assets/section-builds-dark.svg" width="100%" alt="02 / Builds" />
+  </picture>
 </p>
 
 <p align="center">
-  <sub><b>FRONTEND &amp; MOBILE</b></sub><br />
-  <img src="assets/stack-react.svg" height="34" alt="React" />
-  <img src="assets/stack-nextjs.svg" height="34" alt="Next.js" />
-  <img src="assets/stack-typescript.svg" height="34" alt="TypeScript" />
-  <img src="assets/stack-tailwind.svg" height="34" alt="Tailwind CSS" />
-  <img src="assets/stack-kotlin.svg" height="34" alt="Kotlin" />
-  <img src="assets/stack-jetpack-compose.svg" height="34" alt="Jetpack Compose" />
-  <img src="assets/stack-threejs.svg" height="34" alt="Three.js" />
-  <img src="assets/stack-html.svg" height="34" alt="HTML" />
+  <a href="https://github.com/Cognitive-Hamza/Content_Generator"><img src="assets/build-content-generator.svg" width="100%" alt="01 Content_Generator: a research, write and edit agent for blogs, articles and social posts, with web research, brand profiles and cost tracking." /></a>
 </p>
 
 <p align="center">
-  <sub><b>DATA</b></sub><br />
-  <img src="assets/stack-postgresql.svg" height="34" alt="PostgreSQL" />
-  <img src="assets/stack-mysql.svg" height="34" alt="MySQL" />
-  <img src="assets/stack-qdrant.svg" height="34" alt="Qdrant" />
-  <img src="assets/stack-numpy.svg" height="34" alt="NumPy" />
-  <img src="assets/stack-pandas.svg" height="34" alt="Pandas" />
-  <img src="assets/stack-plotly.svg" height="34" alt="Plotly" />
+  <a href="https://github.com/Cognitive-Hamza/MathMate"><img src="assets/build-mathmate.svg" width="100%" alt="02 MathMate: an Android mental-maths trainer for kids with timed modes, streaks, star ratings and saved personal bests." /></a>
 </p>
 
 <p align="center">
-  <sub><b>SYSTEMS &amp; TOOLING</b></sub><br />
-  <img src="assets/stack-linux.svg" height="34" alt="Linux" />
-  <img src="assets/stack-docker.svg" height="34" alt="Docker" />
-  <img src="assets/stack-git.svg" height="34" alt="Git" />
-  <img src="assets/stack-github-actions.svg" height="34" alt="GitHub Actions" />
-  <img src="assets/stack-aws-s3.svg" height="34" alt="AWS S3" />
-  <img src="assets/stack-sentry.svg" height="34" alt="Sentry" />
-  <img src="assets/stack-pytest.svg" height="34" alt="pytest" />
-  <img src="assets/stack-streamlit.svg" height="34" alt="Streamlit" />
-  <img src="assets/stack-jupyter.svg" height="34" alt="Jupyter" />
+  <a href="https://github.com/Cognitive-Hamza/Python-Projects"><img src="assets/build-python-projects.svg" width="100%" alt="03 Python-Projects: a notebook collection of practical Python programs." /></a>
 </p>
-
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">Public Builds</h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-<sub><code>01</code></sub>&nbsp; **[Content_Generator](https://github.com/Cognitive-Hamza/Content_Generator)**
-
-A research, write and edit agent for blogs, articles and social posts. Runs on Claude Haiku 5.5 or GPT-6 Luna, or both side by side, with web research, brand profiles and cost tracking.
-
-`Python` `Claude` `OpenAI` `Tavily`
-
-<sub>STATUS · Public source, runs with <code>python main.py</code></sub>
-
-</td>
-    <td width="50%" valign="top">
-
-<sub><code>02</code></sub>&nbsp; **[Python-Projects](https://github.com/Cognitive-Hamza/Python-Projects)**
-
-A notebook collection of practical Python programs: trackers, calculators, quizzes and small management systems.
-
-`Python` `Jupyter`
-
-<sub>STATUS · Public source, one notebook per program</sub>
-
-</td>
-  </tr>
-</table>
 
 <p align="center"><sub>Most of my professional AIOps work is internal. These repositories are personal public builds.</sub></p>
 
-<p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
-
-<h3 align="center">Activity</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/section-activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/section-activity-light.svg" />
+    <img src="assets/section-activity-dark.svg" width="100%" alt="03 / Activity" />
+  </picture>
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Cognitive-Hamza&background=1747C9&border=FFFFFF22&stroke=FFFFFF33&ring=C8FF2E&fire=C8FF2E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C8FF2E&sideLabels=D7E3FF&dates=C9D8FF&border_radius=14" alt="Hamza Ansari's GitHub contribution streak: total contributions, current streak and longest streak" />
