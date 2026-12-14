@@ -57,13 +57,13 @@
   <tr>
     <td width="50%" valign="top">
 
-<sub><code>01</code></sub>&nbsp; **[StreamLit-deployments](https://github.com/Cognitive-Hamza/StreamLit-deployments)**
+<sub><code>01</code></sub>&nbsp; **[Content_Generator](https://github.com/Cognitive-Hamza/Content_Generator)**
 
-Small Python programs (a library manager, a mini shop, a quiz, calculators and games) rebuilt as interactive Streamlit web apps.
+A research, write and edit agent for blogs, articles and social posts. Runs on Claude Haiku 5.5 or GPT-6 Luna, or both side by side, with web research, brand profiles and cost tracking.
 
-`Python` `Streamlit`
+`Python` `Claude` `OpenAI` `Tavily`
 
-<sub>STATUS · Public source, runs with <code>streamlit run</code></sub>
+<sub>STATUS · Public source, runs with <code>python main.py</code></sub>
 
 </td>
     <td width="50%" valign="top">
